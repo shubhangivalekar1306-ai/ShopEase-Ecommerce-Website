@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="thankyou-body">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Shop<span>Ease</span></a>
+        <a href="index.html" class="continue-link">Home</a>
+    </header>
+
+    <main class="thankyou-container">
+
+        <div class="confetti confetti-one">✦</div>
+        <div class="confetti confetti-two">✧</div>
+        <div class="confetti confetti-three">✦</div>
+        <div class="confetti confetti-four">✧</div>
+        <div class="confetti confetti-five">✦</div>
+
+        <div class="thankyou-card">
+
+            <div class="success-animation">
+                <div class="success-circle">
+                    <span>✓</span>
+                </div>
+            </div>
+
+            <p class="thankyou-tag">ORDER CONFIRMED</p>
+
+            <h1>Thank You!</h1>
+
+            <h2 id="thankyou-name">Your order is confirmed.</h2>
+
+            <p class="thankyou-message">
+                Thank you for shopping with ShopEase!
+                Your order has been placed successfully.
+                We hope you enjoy your shopping experience.
+            </p>
+
+            <div class="thankyou-graphic">
+                <div class="gift-box">🎁</div>
+                <div class="shopping-bag">🛍️</div>
+                <div class="sparkle">✨</div>
+            </div>
+
+            <a href="index.html" class="thankyou-btn">
+                Continue Shopping →
+            </a>
+
+            <p class="thankyou-note">Happy Shopping with ShopEase ❤️</p>
+
+        </div>
+
+    </main>
+
+    <footer class="thankyou-footer">
+
+        <div class="footer-brand">
+            <h2>Shop<span>Ease</span></h2>
+            <p>Your style, your choice, your shopping destination.</p>
+        </div>
+
+        <div class="footer-social">
+            <a href="index.html">Home</a>
+            <a href="index.html#shop">Shop</a>
+            <a href="index.html#about">About</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ShopEase. All rights reserved.</p>
+            <p>Made with ❤️ for your shopping experience.</p>
+        </div>
+
+    </footer>
+
+    <script>
+        const customerName = localStorage.getItem("customerName");
+
+        if (customerName) {
+            document.getElementById("thankyou-name").innerText =
+                "Thank you, " + customerName + "!";
+            localStorage.removeItem("customerName");
+        }
+    </script>
+
+</body>
+
+</html>

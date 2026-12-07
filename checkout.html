@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Shop<span>Ease</span></a>
+        <a href="cart.html" class="continue-link">← Back to Cart</a>
+    </header>
+
+    <main class="cart-page">
+
+        <div class="cart-heading">
+            <p>ALMOST THERE!</p>
+            <h1>Checkout</h1>
+            <span>Enter your details to place your order</span>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+                <h2>Delivery Details</h2>
+
+                <form id="checkout-form">
+
+                    <label>Full Name</label>
+                    <input type="text" id="full-name" placeholder="Enter your full name" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" required>
+
+                    <label>Delivery Address</label>
+                    <textarea id="address" placeholder="Enter your complete address" rows="4" required></textarea>
+
+                    <label>City</label>
+                    <input type="text" id="city" placeholder="Enter your city" required>
+
+                    <label>PIN Code</label>
+                    <input type="text" id="pincode" placeholder="Enter 6-digit PIN code" pattern="[0-9]{6}" required>
+
+                    <button type="submit" class="checkout-btn">
+                        Place Order →
+                    </button>
+
+                </form>
+            </section>
+
+            <aside class="order-summary">
+                <h2>Order Summary</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="summary-line">
+                    <span>Total</span>
+                    <span id="checkout-total">₹0</span>
+                </div>
+
+                <p class="secure-note">🔒 Demo Checkout Experience</p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/product.js"></script>
+    <script src="js/checkout.js"></script>
+
+</body>
+
+</html>

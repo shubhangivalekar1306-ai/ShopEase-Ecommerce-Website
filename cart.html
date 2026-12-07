@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Shop<span>Ease</span></a>
+        <a href="index.html" class="continue-link">← Continue Shopping</a>
+    </header>
+
+    <main class="cart-page">
+
+        <div class="cart-heading">
+            <p>YOUR SHOPPING BAG</p>
+            <h1>Shopping Cart</h1>
+            <span>Review your items before checkout</span>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+                <div class="cart-list-heading">
+                    <h2>Your Items</h2>
+                    <span>ShopEase Collection</span>
+                </div>
+
+                <div id="cart-items"></div>
+
+                <a href="index.html" class="back-shopping">
+                    ← Continue Shopping
+                </a>
+            </section>
+
+            <aside class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cart-total">Total: ₹0</span>
+                </div>
+
+                <div class="summary-note">
+                    Shipping and taxes are calculated at checkout.
+                </div>
+
+                <button class="checkout-btn" type="button" onclick="window.location.href='checkout.html'">
+                    Proceed to Checkout →
+                </button>
+                <p class="secure-note">🔒 Secure Shopping Experience</p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/product.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+
+</html>
